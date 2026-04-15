@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Lead Qualification — Capture & Score Leads Instantly</title>
+  <meta name="description" content="AI-powered lead scoring and sales routing. Submit a lead and get instant qualification, scoring, and actionable recommendations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ─── Ambient Background ────────────────────────────────── -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+  <div class="bg-glow bg-glow--3"></div>
+
+  <!-- ─── Navigation ────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__icon">⚡</span>
+      <span class="nav__brand">LeadEngine<span class="nav__brand--ai">AI</span></span>
+    </div>
+    <div class="nav__links">
+      <a href="#features" class="nav__link">Features</a>
+      <a href="#how-it-works" class="nav__link">How It Works</a>
+      <a href="#demo" class="nav__link">Try Demo</a>
+      <a href="/dashboard" class="nav__btn" id="nav-dashboard-btn">Dashboard →</a>
+    </div>
+  </nav>
+
+  <!-- ─── Hero ──────────────────────────────────────────────── -->
+  <header class="hero" id="hero">
+    <div class="hero__badge">
+      <span class="hero__badge-dot"></span>
+      AI-Powered Sales Intelligence
+    </div>
+    <h1 class="hero__title">
+      Qualify Leads in<br />
+      <span class="hero__title--gradient">Seconds, Not Hours</span>
+    </h1>
+    <p class="hero__subtitle">
+      AI scores every inbound lead, detects budget &amp; urgency signals,
+      and routes hot prospects to your sales team — instantly.
+    </p>
+    <div class="hero__actions">
+      <a href="#demo" class="btn btn--primary" id="hero-cta">
+        <span>Try Live Demo</span>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#how-it-works" class="btn btn--ghost" id="hero-secondary">How It Works</a>
+    </div>
+    <div class="hero__stats">
+      <div class="hero__stat">
+        <span class="hero__stat-value">85%</span>
+        <span class="hero__stat-label">Faster Qualification</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <span class="hero__stat-value">3x</span>
+        <span class="hero__stat-label">More Conversions</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <span class="hero__stat-value">&lt;2s</span>
+        <span class="hero__stat-label">Response Time</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── Features ──────────────────────────────────────────── -->
+  <section class="features" id="features">
+    <div class="section-header">
+      <span class="section-tag">Capabilities</span>
+      <h2 class="section-title">Everything You Need to<br/><span class="text-gradient">Close More Deals</span></h2>
+    </div>
+    <div class="features__grid">
+      <div class="feature-card" id="feature-scoring">
+        <div class="feature-card__icon">🎯</div>
+        <h3 class="feature-card__title">AI Lead Scoring</h3>
+        <p class="feature-card__desc">Multi-signal analysis: budget, urgency, intent, and ICP match scored 0–100 in real time.</p>
+      </div>
+      <div class="feature-card" id="feature-enrichment">
+        <div class="feature-card__icon">🔍</div>
+        <h3 class="feature-card__title">Auto Enrichment</h3>
+        <p class="feature-card__desc">Pulls company data, employee count, revenue, and tech stack from Clearbit & domain analysis.</p>
+      </div>
+      <div class="feature-card" id="feature-routing">
+        <div class="feature-card__icon">🚀</div>
+        <h3 class="feature-card__title">Smart Routing</h3>
+        <p class="feature-card__desc">Hot leads trigger instant Slack alerts. Warm leads enter nurture sequences. Cold leads get archived.</p>
+      </div>
+      <div class="feature-card" id="feature-crm">
+        <div class="feature-card__icon">📊</div>
+        <h3 class="feature-card__title">CRM Integration</h3>
+        <p class="feature-card__desc">Push scored leads to Airtable or HubSpot with full analysis, tags, and assigned reps.</p>
+      </div>
+      <div class="feature-card" id="feature-memory">
+        <div class="feature-card__icon">🧠</div>
+        <h3 class="feature-card__title">Memory Layer</h3>
+        <p class="feature-card__desc">Detects repeat leads, tracks interactions, and builds relationship context over time.</p>
+      </div>
+      <div class="feature-card" id="feature-n8n">
+        <div class="feature-card__icon">⚙️</div>
+        <h3 class="feature-card__title">n8n Orchestration</h3>
+        <p class="feature-card__desc">Visual workflow automation — connect any tool, trigger any action, zero vendor lock-in.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── How It Works ──────────────────────────────────────── -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-header">
+      <span class="section-tag">Process</span>
+      <h2 class="section-title">From Submission to<br/><span class="text-gradient">Sales Call in Seconds</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step" id="step-1">
+        <div class="step__number">01</div>
+        <div class="step__content">
+          <h3 class="step__title">Lead Captured</h3>
+          <p class="step__desc">Form submission or webhook triggers the pipeline. Data is validated and normalized.</p>
+        </div>
+        <div class="step__line"></div>
+      </div>
+      <div class="step" id="step-2">
+        <div class="step__number">02</div>
+        <div class="step__content">
+          <h3 class="step__title">AI Analyzes</h3>
+          <p class="step__desc">GPT-4.1 scores budget, urgency, intent, and ICP match. Returns structured JSON in &lt;2 seconds.</p>
+        </div>
+        <div class="step__line"></div>
+      </div>
+      <div class="step" id="step-3">
+        <div class="step__number">03</div>
+        <div class="step__content">
+          <h3 class="step__title">Smart Routing</h3>
+          <p class="step__desc">HOT → Slack alert + sales rep. WARM → nurture sequence. COLD → archived automatically.</p>
+        </div>
+        <div class="step__line"></div>
+      </div>
+      <div class="step" id="step-4">
+        <div class="step__number">04</div>
+        <div class="step__content">
+          <h3 class="step__title">CRM Updated</h3>
+          <p class="step__desc">Lead pushed to Airtable/HubSpot with full score, tags, and recommended next action.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Live Demo ─────────────────────────────────────────── -->
+  <section class="demo" id="demo">
+    <div class="section-header">
+      <span class="section-tag">Live Demo</span>
+      <h2 class="section-title">See It In Action —<br/><span class="text-gradient">Submit a Test Lead</span></h2>
+    </div>
+
+    <div class="demo__container">
+      <!-- Input Form -->
+      <div class="demo__form-wrapper">
+        <form class="demo__form" id="lead-form">
+          <div class="form-group">
+            <label for="lead-name" class="form-label">Full Name *</label>
+            <input type="text" id="lead-name" name="name" class="form-input" placeholder="John Doe" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="lead-email" class="form-label">Email *</label>
+              <input type="email" id="lead-email" name="email" class="form-input" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="lead-phone" class="form-label">Phone</label>
+              <input type="tel" id="lead-phone" name="phone" class="form-input" placeholder="+1 (555) 123-4567" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="lead-company" class="form-label">Company</label>
+              <input type="text" id="lead-company" name="company" class="form-input" placeholder="XYZ Ltd" />
+            </div>
+            <div class="form-group">
+              <label for="lead-title" class="form-label">Job Title</label>
+              <input type="text" id="lead-title" name="job_title" class="form-input" placeholder="VP of Sales" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="lead-message" class="form-label">Message / Inquiry *</label>
+            <textarea id="lead-message" name="message" class="form-input form-textarea" rows="4" placeholder="We want to automate our sales pipeline. Budget around $5k. Need this done ASAP." required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="lead-source" class="form-label">Source</label>
+            <select id="lead-source" name="source" class="form-input form-select">
+              <option value="website">Website</option>
+              <option value="referral">Referral</option>
+              <option value="linkedin">LinkedIn</option>
+              <option value="cold_outreach">Cold Outreach</option>
+              <option value="event">Event / Conference</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submit-lead-btn">
+            <span class="btn__text">Analyze Lead with AI</span>
+            <span class="btn__loader" style="display:none;">
+              <span class="spinner"></span>
+              Analyzing...
+            </span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Results Panel -->
+      <div class="demo__results" id="results-panel">
+        <div class="results-placeholder" id="results-placeholder">
+          <div class="results-placeholder__icon">🤖</div>
+          <h3 class="results-placeholder__title">AI Analysis Results</h3>
+          <p class="results-placeholder__desc">Submit a lead to see real-time AI scoring, intent analysis, and routing recommendations.</p>
+        </div>
+
+        <div class="results-content" id="results-content" style="display:none;">
+          <!-- Score Header -->
+          <div class="result-score" id="result-score-header">
+            <div class="result-score__ring" id="score-ring">
+              <svg viewBox="0 0 120 120" class="score-svg">
+                <circle cx="60" cy="60" r="54" class="score-svg__track" />
+                <circle cx="60" cy="60" r="54" class="score-svg__fill" id="score-circle" />
+              </svg>
+              <span class="result-score__value" id="score-value">0</span>
+            </div>
+            <div class="result-score__meta">
+              <span class="result-score__category" id="score-category">—</span>
+              <span class="result-score__label">Lead Score</span>
+            </div>
+          </div>
+
+          <!-- Metrics -->
+          <div class="result-metrics" id="result-metrics">
+            <div class="result-metric" id="metric-intent">
+              <span class="result-metric__label">Intent</span>
+              <span class="result-metric__value" id="metric-intent-val">—</span>
+            </div>
+            <div class="result-metric" id="metric-budget">
+              <span class="result-metric__label">Budget</span>
+              <span class="result-metric__value" id="metric-budget-val">—</span>
+            </div>
+            <div class="result-metric" id="metric-urgency">
+              <span class="result-metric__label">Urgency</span>
+              <span class="result-metric__value" id="metric-urgency-val">—</span>
+            </div>
+            <div class="result-metric" id="metric-icp">
+              <span class="result-metric__label">ICP Match</span>
+              <span class="result-metric__value" id="metric-icp-val">—</span>
+            </div>
+          </div>
+
+          <!-- Summary -->
+          <div class="result-summary" id="result-summary">
+            <h4 class="result-summary__title">📝 AI Summary</h4>
+            <p class="result-summary__text" id="summary-text">—</p>
+          </div>
+
+          <!-- Action -->
+          <div class="result-action" id="result-action">
+            <h4 class="result-action__title">🎬 Recommended Action</h4>
+            <p class="result-action__text" id="action-text">—</p>
+          </div>
+
+          <!-- Signals -->
+          <div class="result-signals" id="result-signals">
+            <div class="result-signals__group">
+              <h4 class="result-signals__title">✅ Key Signals</h4>
+              <ul class="result-signals__list" id="signals-list"></ul>
+            </div>
+            <div class="result-signals__group">
+              <h4 class="result-signals__title">⚠️ Risk Factors</h4>
+              <ul class="result-signals__list result-signals__list--risk" id="risks-list"></ul>
+            </div>
+          </div>
+
+          <!-- Deal Info -->
+          <div class="result-deal" id="result-deal">
+            <div class="result-deal__item">
+              <span class="result-deal__label">💵 Est. Deal Size</span>
+              <span class="result-deal__value" id="deal-size">—</span>
+            </div>
+            <div class="result-deal__item">
+              <span class="result-deal__label">🏷️ Assigned To</span>
+              <span class="result-deal__value" id="deal-assignment">—</span>
+            </div>
+          </div>
+
+          <!-- JSON Toggle -->
+          <button class="btn btn--ghost btn--small" id="toggle-json-btn" type="button">View Raw JSON</button>
+          <pre class="result-json" id="result-json" style="display:none;"></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Footer ────────────────────────────────────────────── -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="nav__icon">⚡</span>
+        <span class="nav__brand">LeadEngine<span class="nav__brand--ai">AI</span></span>
+      </div>
+      <p class="footer__text">AI-Powered Lead Qualification & Sales Routing Agent</p>
+      <div class="footer__links">
+        <a href="/dashboard" class="footer__link" id="footer-dashboard">Dashboard</a>
+        <a href="#demo" class="footer__link">Live Demo</a>
+        <a href="/api/health" class="footer__link" id="footer-health">API Status</a>
+      </div>
+      <p class="footer__copy">Built with ❤️ and AI · © 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
